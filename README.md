@@ -29,14 +29,13 @@ For commercial alternatives, see the [amplifier options lesson](https://rail.wvu
 ## Names and contributions
 
 Folders and ordinary files use lowercase names with hyphens.
-Altium source names and fabrication extensions retain their tool conventions; see the [design notes](design/README.md).
-The [file map](docs/file-map.json) lists earlier paths and their replacements.
+Altium source names and fabrication extensions retain their tool conventions. See the [design notes](design/README.md).
+The [file map](docs/file-map.json) lists the current locations of files from `os_radio_astro_hw`.
 Follow the [contribution guide](CONTRIBUTING.md) when updating a design or fabrication set.
 
-Previously named `os_radio_astro_hw`. Keep that name unused so GitHub's repository redirects continue working.
 See the [repository map](https://rail.wvu.edu/dspira/repository-map/) for related projects.
 
-Lessons belong in [dspira](https://github.com/WVURAIL/dspira).
+Lessons belong in [dspira-site](https://github.com/WVURAIL/dspira-site).
 Applications and processing code belong in [dspira-software](https://github.com/WVURAIL/dspira-software).
 
 ## Credits and licenses

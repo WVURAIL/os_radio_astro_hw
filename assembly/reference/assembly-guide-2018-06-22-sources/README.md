@@ -7,7 +7,7 @@ Match component values to your board revision.
 
 ## Source and changes
 
-Imported from [WVURAIL/memos, commit `8da9c9a522b3934222913d00c295ffaf49cda47d`](https://github.com/WVURAIL/memos/tree/8da9c9a522b3934222913d00c295ffaf49cda47d/2018_06_22).
+The source snapshot comes from `WVURAIL/memos` at commit `8da9c9a522b3934222913d00c295ffaf49cda47d`.
 All original paths below are relative to its `2018_06_22/` directory.
 The LaTeX and style files were renamed, and only the package name in `\usepackage` and `\ProvidesPackage` changed.
 The two PNG files retain their original bytes. No PDF was regenerated from these sources.

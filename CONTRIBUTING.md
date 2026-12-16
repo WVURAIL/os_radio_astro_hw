@@ -1,7 +1,7 @@
 # Contributing
 
 Keep board designs, fabrication files, and amplifier assembly references here.
-Send classroom lessons to [dspira](https://github.com/WVURAIL/dspira).
+Send classroom lessons to [dspira-site](https://github.com/WVURAIL/dspira-site).
 Send software to [dspira-software](https://github.com/WVURAIL/dspira-software).
 
 ## File organization
@@ -26,7 +26,7 @@ Review copper layers, solder masks, silkscreens, board outline, and drill data t
 Export a matching schematic PDF when updating the editable sources.
 
 For file moves, verify that the design and fabrication bytes remain unchanged.
-Add old-to-new paths to `docs/file-map.json` and update affected links in the `dspira` website.
+Add old-to-new paths to `docs/file-map.json` and update affected links in `dspira-site`.
 
 A machine-readable bill of materials is still needed.
 Export it from Altium and verify it against the schematic and parts guide before publishing it.
