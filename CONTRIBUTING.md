@@ -28,8 +28,8 @@ Export a matching schematic PDF when updating the editable sources.
 For file moves, verify that the design and fabrication bytes remain unchanged.
 Add old-to-new paths to `docs/file-map.json` and update affected links in `dspira-site`.
 
-A machine-readable bill of materials is still needed.
-Export it from Altium and verify it against the schematic and parts guide before publishing it.
+The repository has no machine-readable bill of materials.
+Export one from Altium and verify it against the schematic and parts guide before publishing it.
 
 ## Check the repository
 
@@ -47,5 +47,5 @@ own reviewed file list before extending the check.
 
 These checks do not compare rendered Word/PDF content, verify a BOM, prove
 schematic/layout agreement, or validate electrical or manufacturing behavior.
-Keep the manual design review above. CI dependency updates are grouped weekly;
-major updates remain separate pull requests.
+Do the manual design review above as well. CI dependency updates are grouped
+weekly; major updates come as separate pull requests.

@@ -19,5 +19,5 @@ Download the [repository ZIP](https://github.com/WVURAIL/dspira-hardware/archive
 If your manufacturer requests a ZIP, zip the eight files inside `fabrication/v3/` together.
 Keep this complete set together and match it to the [version 3 schematic](../design/amplifier-v3.pdf).
 
-Fabrication outputs remain tracked so builders can order boards without owning Altium.
+Fabrication outputs are tracked so builders can order boards without Altium.
 The files use the board design's [CC0 notice](../LICENSE).
