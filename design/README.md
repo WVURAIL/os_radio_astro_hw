@@ -7,7 +7,7 @@
 | [Altium PCB layout](altium/HI_Amplifier.PcbDoc) | Editable board layout |
 
 The PCB stores references to `HI_Amplifer_schematic`, including that original spelling.
-Both native filenames remain unchanged to preserve those associations.
+Both native filenames are unchanged to keep those associations.
 Their mixed case is limited to this source pair; ordinary filenames elsewhere use lowercase and hyphens.
 
 The repository contains standalone Altium documents, without an Altium project file.
