@@ -7,7 +7,8 @@ earlier WVU RAIL project and the [historical file map](docs/file-map.json).
 ## Amplifier v3 records
 
 * [Original drawing](design/amplifier-v3.pdf) accompanies the unchanged
-  [Altium files](design/altium/) and [fabrication exports](fabrication/v3/).
+  [Altium files](design/altium/) and [gerber files](fabrication/v3/).
+  The `master` branch keeps the original folders and file names.
 * [Alternate drawing](design/reference/amplifier-v3-1938bfb.pdf) preserves the
   edition in commit `1938bfb`. The maintained repository also contains this
   [edition](https://github.com/WVURAIL/dspira-hardware/blob/main/design/amplifier-v3.pdf).
