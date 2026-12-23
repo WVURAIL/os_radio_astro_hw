@@ -2,7 +2,9 @@
 
 Keep board designs, fabrication files, and amplifier assembly references here.
 Send classroom lessons to [dspira-site](https://github.com/WVURAIL/dspira-site).
-Send software to [dspira-software](https://github.com/WVURAIL/dspira-software).
+Send GNU Radio programs to [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail).
+
+These files are on the `dspira-hardware` branch. Choose it as the base of a pull request; GitHub suggests `main`, which keeps the original files.
 
 ## File organization
 
@@ -47,5 +49,4 @@ own reviewed file list before extending the check.
 
 These checks do not compare rendered Word/PDF content, verify a BOM, prove
 schematic/layout agreement, or validate electrical or manufacturing behavior.
-Do the manual design review above as well. CI dependency updates are grouped
-weekly; major updates come as separate pull requests.
+Do the manual design review above as well.

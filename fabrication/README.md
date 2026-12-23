@@ -15,7 +15,7 @@ The file contents are unchanged from the original fabrication set.
 | [amplifier-v3.GKO](v3/amplifier-v3.GKO) | Board outline, exported from the keep-out layer |
 | [amplifier-v3.TXT](v3/amplifier-v3.TXT) | NC drill data |
 
-Download the [repository ZIP](https://github.com/WVURAIL/dspira-hardware/archive/refs/heads/main.zip) and extract it.
+Download the [ZIP of all hardware files](https://github.com/WVURAIL/os_radio_astro_hw/archive/refs/heads/dspira-hardware.zip) and extract it.
 If your manufacturer requests a ZIP, zip the eight files inside `fabrication/v3/` together.
 Keep this complete set together and match it to the [version 3 schematic](../design/amplifier-v3.pdf).
 

@@ -2,9 +2,8 @@ name: Hardware files
 
 on:
   push:
-    branches: [main]
+    branches: [dspira-hardware]
   pull_request:
-  workflow_dispatch:
 
 permissions:
   contents: read
