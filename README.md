@@ -36,7 +36,7 @@ Follow the [contribution guide](CONTRIBUTING.md) when updating a design or fabri
 See the [repository map](https://rail.wvu.edu/dspira/repository-map/) for related projects.
 
 Lessons belong on the [DSPIRA website](https://rail.wvu.edu/dspira/); its [guide](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/CONTRIBUTING.md) says where each one goes.
-GNU Radio programs belong in [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail).
+GNU Radio programs belong in [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/new-site).
 
 ## Credits and licenses
 

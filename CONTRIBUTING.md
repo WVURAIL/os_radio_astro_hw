@@ -2,9 +2,9 @@
 
 Keep board designs, fabrication files, and amplifier assembly references here.
 Send lessons to the [DSPIRA website](https://rail.wvu.edu/dspira/). Its [guide](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/CONTRIBUTING.md) says where each one goes.
-Send GNU Radio programs to [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail).
+Send GNU Radio programs to [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/new-site).
 
-These files are on the `dspira-hardware` branch. Choose it as the base of a pull request; GitHub suggests `main`, which keeps the original files.
+These files are on the `new-site` branch. Choose it as the base of a pull request; GitHub suggests `main`, which keeps the original files.
 
 ## File organization
 

@@ -2,7 +2,7 @@ name: Hardware files
 
 on:
   push:
-    branches: [dspira-hardware]
+    branches: [new-site]
   pull_request:
 
 permissions:
