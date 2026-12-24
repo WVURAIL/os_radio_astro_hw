@@ -1,7 +1,7 @@
 # Contributing
 
 Keep board designs, fabrication files, and amplifier assembly references here.
-Send classroom lessons to [dspira-site](https://github.com/WVURAIL/dspira-site).
+Send lessons to the [DSPIRA website](https://rail.wvu.edu/dspira/). Its [guide](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/CONTRIBUTING.md) says where each one goes.
 Send GNU Radio programs to [gr-rail](https://github.com/WVURAIL/gr-radio_astro/tree/gr-rail).
 
 These files are on the `dspira-hardware` branch. Choose it as the base of a pull request; GitHub suggests `main`, which keeps the original files.
@@ -28,7 +28,7 @@ Review copper layers, solder masks, silkscreens, board outline, and drill data t
 Export a matching schematic PDF when updating the editable sources.
 
 For file moves, verify that the design and fabrication bytes remain unchanged.
-Add old-to-new paths to `docs/file-map.json` and update affected links in `dspira-site`.
+Add old-to-new paths to `docs/file-map.json` and update the links on the DSPIRA website. Its list of these documents is [hardware_documents.json](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/dspira/_data/hardware_documents.json).
 
 The repository has no machine-readable bill of materials.
 Export one from Altium and verify it against the schematic and parts guide before publishing it.
