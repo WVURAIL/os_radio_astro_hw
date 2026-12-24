@@ -1,0 +1,38 @@
+[
+ {
+  "on": "1",
+  "author": "dependabot[bot]",
+  "created": "2026-10-30T19:35:15Z",
+  "text": "A newer version of pypdf exists, but since this PR has been edited by someone other than Dependabot I haven't updated it. You'll get a PR for the updated version as normal once this PR is merged."
+ },
+ {
+  "on": "1",
+  "author": "djgormley",
+  "created": "2026-11-07T01:33:02Z",
+  "text": "@dependabot rebase"
+ },
+ {
+  "on": "3",
+  "author": "dependabot[bot]",
+  "created": "2026-11-20T19:35:14Z",
+  "text": "Superseded by #4."
+ },
+ {
+  "on": "4",
+  "author": "dependabot[bot]",
+  "created": "2026-11-27T19:35:10Z",
+  "text": "Superseded by #5."
+ },
+ {
+  "on": "5",
+  "author": "dependabot[bot]",
+  "created": "2026-12-04T19:34:22Z",
+  "text": "Superseded by #6."
+ },
+ {
+  "on": "6",
+  "author": "dependabot[bot]",
+  "created": "2026-12-11T19:34:01Z",
+  "text": "Superseded by #7."
+ }
+]
