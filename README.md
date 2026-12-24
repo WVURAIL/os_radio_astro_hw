@@ -5,7 +5,9 @@ The amplifier serves the DSPIRA horn telescope at 1420 MHz.
 
 **Who it is for:** people who want to make the amplifier board or change its design. To buy an amplifier instead, read [Amplifier options](https://rail.wvu.edu/dspira/LNA).
 
-**Where to start:** the [hardware guide](https://rail.wvu.edu/dspira/hardware/), or the [amplifier construction lesson](https://rail.wvu.edu/dspira/DetailedLNAInstructions).
+**Where to start:** the [Amplifier page](https://rail.wvu.edu/dspira/hardware/), or the [amplifier construction lesson](https://rail.wvu.edu/dspira/DetailedLNAInstructions).
+
+**Related:** the amplifier goes between the antenna and the receiver of the telescope in [dspira-lessons](https://github.com/WVURAIL/dspira-lessons/tree/new-site).
 
 ## Find what you need
 
@@ -36,20 +38,20 @@ Follow the [contribution guide](CONTRIBUTING.md) when updating a design or fabri
 
 ## Which repository do you need?
 
-The lab's telescope projects are in eight repositories, one for each purpose:
+Each part of the lab's telescope projects has a page on the website and a repository:
 
-| You want to | Repository |
-| --- | --- |
-| Teach a class with ready activities and worksheets | [cra](https://github.com/WVURAIL/cra/tree/new-site) |
-| Take the whole course, from signals to observations | [dspira](https://github.com/WVURAIL/dspira/tree/new-site) |
-| Build a horn telescope and observe with it | [dspira-lessons](https://github.com/WVURAIL/dspira-lessons/tree/new-site) |
-| Run the telescope software, or use its GNU Radio blocks | [gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/tree/new-site), where the package is called gr-rail |
-| Make the telescope's amplifier | **This one** |
-| Read what other telescope builders made and measured | [lightwork](https://github.com/WVURAIL/lightwork/tree/new-site) |
-| See how a search for pulsars works | [gr-transient](https://github.com/WVURAIL/gr-transient/tree/new-site) |
-| Change the website itself | [rail.wvu.github.io](https://github.com/WVURAIL/rail.wvu.github.io) |
+| You want to | On the website | Repository |
+| --- | --- | --- |
+| Teach a class with ready activities and worksheets | [For teachers](https://rail.wvu.edu/dspira/teach/) | [cra](https://github.com/WVURAIL/cra/tree/new-site) |
+| Learn the subject, from signals to observations | [Course](https://rail.wvu.edu/dspira/course/) | [dspira](https://github.com/WVURAIL/dspira/tree/new-site) |
+| Build a horn telescope and observe with it | [Build a telescope](https://rail.wvu.edu/dspira/start/) | [dspira-lessons](https://github.com/WVURAIL/dspira-lessons/tree/new-site) |
+| Run the telescope software, or use its GNU Radio blocks | [Telescope software](https://rail.wvu.edu/dspira/software/) | [gr-radio_astro](https://github.com/WVURAIL/gr-radio_astro/tree/new-site), where the package is called gr-rail |
+| Make the telescope's amplifier | [Amplifier](https://rail.wvu.edu/dspira/hardware/) | **This one** |
+| Read what other telescope builders made and measured | [LightWork memos](https://rail.wvu.edu/lightwork/) | [lightwork](https://github.com/WVURAIL/lightwork/tree/new-site) |
+| See how a search for pulsars works | [Pulsar search](https://rail.wvu.edu/dspira/research-examples/) | [gr-transient](https://github.com/WVURAIL/gr-transient/tree/new-site) |
+| Change the website itself | [rail.wvu.edu](https://rail.wvu.edu/) | [rail.wvu.github.io](https://github.com/WVURAIL/rail.wvu.github.io) |
 
-[This chart](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/.github/REPOSITORIES.md) shows how they are related.
+[This picture](https://github.com/WVURAIL/rail.wvu.github.io/blob/main/.github/REPOSITORIES.md) shows how they fit together.
 
 ## Credits and licenses
 
