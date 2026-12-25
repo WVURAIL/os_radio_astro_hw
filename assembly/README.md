@@ -23,6 +23,7 @@ Compare these values with your board before you order parts:
 | R6 | 5.8 Ω | 17.4 Ω | 17.4 Ω |
 | R8 | 50 Ω | 150 Ω | 50 Ω |
 | R9, R10 | 870 Ω | 287 Ω | 287 Ω |
+| IC1 | LM2940 | LM2940 | LM2940, but the Digikey number is for an LM2937 |
 
 The other resistors, capacitors and inductors have the same values in all three documents.
 If you don't know which values fit your board, ask [rail@wvu.edu](mailto:rail@wvu.edu).
